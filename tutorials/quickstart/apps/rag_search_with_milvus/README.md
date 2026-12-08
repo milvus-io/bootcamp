@@ -31,7 +31,7 @@ $ cd bootcamp/tutorials/quickstart/app/rag_search_with_milvus
 
 - Set environment variables
 
-  Modify the environment file [.env](./.env) to change environment variables:
+  Create a `.env` file in the app directory with the following variables:
 
   ```
   OPENAI_API_KEY=************
